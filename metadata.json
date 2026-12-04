@@ -1,0 +1,6 @@
+{
+  "name": "YOUR BRAND NAME — Luxury Men's Ready-to-Wear Suits & Admin Portal",
+  "description": "Luxury editorial men's designer suits e-commerce storefront with an interactive frontend Admin Portal for catalog, collections, inventory, inquiries, and site content management. Developed by Softixium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
